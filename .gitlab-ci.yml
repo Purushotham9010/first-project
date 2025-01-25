@@ -8,14 +8,14 @@ build:
   image: python:3.9
   script:
     - echo "Building the application..."
-    - python ci-cd-pipeline-project/src/main.py
+    - python ci_cd_pipeline_project/src/main.py
 
 test:
   stage: test
   image: python:3.9
   script:
     - echo "Running tests..."
-    - python -m unittest discover -s ci-cd-pipeline-project/tests
+    - python -m unittest discover -s ci_cd_pipeline_project/tests
 
 deploy:
   stage: deploy
