@@ -1,5 +1,5 @@
 import unittest
-from ci-cd-pipeline-project.src.main import main
+from ci_cd_pipeline_project.src.main import main
 
 class TestMain(unittest.TestCase):
     def test_main(self):
